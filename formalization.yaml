@@ -1,0 +1,400 @@
+version: "v0.4"
+project:
+  name: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+  description: >-
+    Formal results on inversion extensions, counting permuting subgroup pairs,
+    parity recurrences and finite integer inequalities for the separation estimates.
+  authors: [Jin Xu]
+  responsible_maintainers: [Jin Xu]
+  license: MIT
+repository:
+  role: substantive-development
+classification:
+  arxiv: [math.GR]
+  msc2020: [20D60, 20D30, 05A30]
+sources:
+  - title: Subgroup Permutability in Generalized Dicyclic Groups and Parity Limits
+    type: article
+    id: 10.5281/zenodo.25646228
+    location: https://doi.org/10.5281/zenodo.25646228
+    relationship: formalizes
+    authors: [Jin Xu]
+    note: Preprint v1. The formalization is partial.
+status:
+  scope: >-
+    Additional formalization for version v1. This project covers conditional uniformity and quotient intersections, the count of marked superspaces, the lifting condition and a uniform Gaussian moment bound under a counting hypothesis.
+    The independent challenge contains statement placeholders.
+    See the claim index for hypotheses, auxiliary results and limitations.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: [propext, Classical.choice, Quot.sound]
+automation:
+  methods:
+    - method: agent
+      models: [GPT-6]
+      framework: OpenAI Codex
+      tool_setup: >-
+        OpenAI Codex assisted extensively in mathematical arguments, writing,
+        proof development, code, tests and statement extraction. Lean 4.37.1
+        with Std is used throughout.
+  notes: Jin Xu directed and checked the work and participated in the Lean formalization.
+fidelity:
+  divergences: >-
+    Finite sums and conditional recurrence identities have the hypotheses
+    shown in their respective statements. The analytic passage to the
+    probability limits, classification details and experimental execution
+    history are outside this snapshot's verified scope.
+review:
+  status: agent-reviewed
+  notes: Internal review. No external peer review is claimed.
+alignment:
+  namespace: Dicyclic
+  statements:
+    - source: "Groups / Dicyclic.Inversion.Base.minus"
+      lean: Dicyclic.Inversion.Base.minus
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.inner_sub"
+      lean: Dicyclic.Inversion.inner_sub
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.squareSpan_base"
+      lean: Dicyclic.Inversion.squareSpan_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.map_zero"
+      lean: Dicyclic.Inversion.Projection.map_zero
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.map_neg"
+      lean: Dicyclic.Inversion.Projection.map_neg
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.pre_base"
+      lean: Dicyclic.Inversion.Projection.pre_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.image_base"
+      lean: Dicyclic.Inversion.Projection.image_base
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.label_eq_iff"
+      lean: Dicyclic.Inversion.Projection.label_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.int_mem"
+      lean: Dicyclic.Inversion.Base.int_mem
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.coset_eq_iff"
+      lean: Dicyclic.Inversion.Base.coset_eq_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join"
+      lean: Dicyclic.Inversion.Base.join
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.left_in"
+      lean: Dicyclic.Inversion.Base.left_in
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.right_in"
+      lean: Dicyclic.Inversion.Base.right_in
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.join_le_iff"
+      lean: Dicyclic.Inversion.Base.join_le_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.project_add"
+      lean: Dicyclic.Inversion.Base.project_add
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Base.project_onto"
+      lean: Dicyclic.Inversion.Base.project_onto
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.extLabel_injective"
+      lean: Dicyclic.Inversion.Projection.extLabel_injective
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Projection.extLabel_permutes_iff"
+      lean: Dicyclic.Inversion.Projection.extLabel_permutes_iff
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.up"
+      lean: Dicyclic.Inversion.Lattice.up
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.Presentation.related_range"
+      lean: Dicyclic.Inversion.Lattice.Presentation.related_range
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.Presentation.down"
+      lean: Dicyclic.Inversion.Lattice.Presentation.down
+      module: Solution
+      status: proved
+    - source: "Groups / Dicyclic.Inversion.Lattice.inner_cyclic_iff"
+      lean: Dicyclic.Inversion.Lattice.inner_cyclic_iff
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_base"
+      lean: Dicyclic.Flags.move_base
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_dbl"
+      lean: Dicyclic.Flags.move_dbl
+      module: Solution
+      status: proved
+    - source: "Flags / Dicyclic.Flags.move_soc"
+      lean: Dicyclic.Flags.move_soc
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.prune"
+      lean: Dicyclic.Types.prune
+      module: Solution
+      status: proved
+    - source: "GroupTypes / Dicyclic.Types.masks_cover"
+      lean: Dicyclic.Types.masks_cover
+      module: Solution
+      status: proved
+    - source: "FlagCount / Dicyclic.Flags.outside"
+      lean: Dicyclic.Flags.outside
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.sum_size"
+      lean: Dicyclic.RelativeFlags.sum_size
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.sum_dim"
+      lean: Dicyclic.RelativeFlags.sum_dim
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.relative_count"
+      lean: Dicyclic.RelativeFlags.relative_count
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.flags_through_iff"
+      lean: Dicyclic.RelativeFlags.flags_through_iff
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.flags_through"
+      lean: Dicyclic.RelativeFlags.flags_through
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.conditional_uniform"
+      lean: Dicyclic.RelativeFlags.conditional_uniform
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.through_count"
+      lean: Dicyclic.RelativeFlags.through_count
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.incidences"
+      lean: Dicyclic.RelativeFlags.incidences
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.total_incidences"
+      lean: Dicyclic.RelativeFlags.total_incidences
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.bad_le"
+      lean: Dicyclic.RelativeFlags.bad_le
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.difference_pow"
+      lean: Dicyclic.RelativeFlags.difference_pow
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.union_bound"
+      lean: Dicyclic.RelativeFlags.union_bound
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.modular"
+      lean: Dicyclic.RelativeFlags.modular
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.meet_common"
+      lean: Dicyclic.RelativeFlags.meet_common
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.quotient_identity"
+      lean: Dicyclic.RelativeFlags.quotient_identity
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.quotient_intersection"
+      lean: Dicyclic.RelativeFlags.quotient_intersection
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.common_dim"
+      lean: Dicyclic.RelativeFlags.common_dim
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.quotient_law"
+      lean: Dicyclic.RelativeFlags.quotient_law
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.ratio_le"
+      lean: Dicyclic.RelativeFlags.ratio_le
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.ratio_error"
+      lean: Dicyclic.RelativeFlags.ratio_error
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.conditional_error"
+      lean: Dicyclic.RelativeFlags.conditional_error
+      module: Solution
+      status: proved
+    - source: "RelativeFlags / Dicyclic.RelativeFlags.replacement"
+      lean: Dicyclic.RelativeFlags.replacement
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.symmetry"
+      lean: Dicyclic.FlagMoments.symmetry
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.gauss_impossible"
+      lean: Dicyclic.FlagMoments.gauss_impossible
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.choose"
+      lean: Dicyclic.FlagMoments.choose
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.marks_count"
+      lean: Dicyclic.FlagMoments.marks_count
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.marks_through"
+      lean: Dicyclic.FlagMoments.marks_through
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.upper_count"
+      lean: Dicyclic.FlagMoments.upper_count
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.upper_mean"
+      lean: Dicyclic.FlagMoments.upper_mean
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.extension"
+      lean: Dicyclic.FlagMoments.extension
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.diff_contains"
+      lean: Dicyclic.FlagMoments.diff_contains
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.vanish_adjoin"
+      lean: Dicyclic.FlagMoments.vanish_adjoin
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.translate_vanish"
+      lean: Dicyclic.FlagMoments.translate_vanish
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.count_step"
+      lean: Dicyclic.FlagMoments.count_step
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.conditional_count"
+      lean: Dicyclic.FlagMoments.conditional_count
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.pair_lift_count"
+      lean: Dicyclic.FlagMoments.pair_lift_count
+      module: Solution
+      status: proved
+    - source: "FlagMoments / Dicyclic.FlagMoments.conditional_probability"
+      lean: Dicyclic.FlagMoments.conditional_probability
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.q_pos"
+      lean: Dicyclic.Tails.q_pos
+      module: Solution
+      status: proved
+    - source: "Tails / Dicyclic.Tails.P_pos"
+      lean: Dicyclic.Tails.P_pos
+      module: Solution
+      status: proved
+    - source: "Variation / Dicyclic.Variation.outside"
+      lean: Dicyclic.Variation.outside
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.cell_bound"
+      lean: Dicyclic.MomentTail.cell_bound
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.exact_weight"
+      lean: Dicyclic.MomentTail.exact_weight
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.split_tilt"
+      lean: Dicyclic.MomentTail.split_tilt
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.dominated"
+      lean: Dicyclic.MomentTail.dominated
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.trim"
+      lean: Dicyclic.MomentTail.trim
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.trimmed"
+      lean: Dicyclic.MomentTail.trimmed
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.count_bound"
+      lean: Dicyclic.MomentTail.count_bound
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.count_lower"
+      lean: Dicyclic.MomentTail.count_lower
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.shift"
+      lean: Dicyclic.MomentTail.shift
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.half_square"
+      lean: Dicyclic.MomentTail.half_square
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.exponent"
+      lean: Dicyclic.MomentTail.exponent
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.marked_bound"
+      lean: Dicyclic.MomentTail.marked_bound
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.denom_pos"
+      lean: Dicyclic.MomentTail.denom_pos
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.envelope_zero"
+      lean: Dicyclic.MomentTail.envelope_zero
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.envelope_bound"
+      lean: Dicyclic.MomentTail.envelope_bound
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.upper"
+      lean: Dicyclic.MomentTail.upper
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.growth"
+      lean: Dicyclic.MomentTail.growth
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.tail"
+      lean: Dicyclic.MomentTail.tail
+      module: Solution
+      status: proved
+    - source: "MomentTail / Dicyclic.MomentTail.determinacy"
+      lean: Dicyclic.MomentTail.determinacy
+      module: Solution
+      status: proved
